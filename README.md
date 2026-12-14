@@ -2,15 +2,15 @@
 
 **Live site:** [vandusensharene.github.io](https://vandusensharene.github.io)
 
-Data analytics portfolio built as part of the Lawrence Technological University / Springboard Data Analytics program. Projects demonstrate skills in Tableau, Python, SQL, Excel/Power Query, and dashboard development, grounded in 10+ years of automotive OEM operations and account management experience.
+Personal site for Sharene Van Dusen: 10+ years supporting automotive OEM customers and their data, now building dashboards, data checks and documentation for automotive sales teams. Projects show Tableau, Python, SQL and Excel/Power Query work built on synthetic or public data.
 
 ## Projects
 
 | Project | Description | Tools |
 |---|---|---|
 | [Sales & Booking Ratio Dashboard](projects/sales-booking-dashboard/) | Interactive dashboard tracking revenue, bookings, and 3-month rolling booking ratios across regions and teams | HTML/JS, Chart.js, Tableau concepts |
-| ChemCorp Financial Analysis | 11-question financial analysis case study *(coming soon)* | Tableau, Excel |
-| Southern Water Corp Economics | Statistical analysis of pump failure behavior *(coming soon)* | Python, pandas, statsmodels |
+| [ChemCorp Financial Analysis](projects/chemcorp/) | 11-question financial analysis case study | Tableau, Excel |
+| [Southern Water Corp Economics](projects/southern-water/) | Plant economics and pump failure statistics | Python, pandas, statsmodels |
 
 ## Repository structure
 
